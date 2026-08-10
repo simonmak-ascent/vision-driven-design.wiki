@@ -7,6 +7,7 @@ Welcome to the VDD community wiki.
 - [Tutorial](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/vdd/docs/tutorial.md)
 - [Command Reference](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/SKILL.md#command-reference)
 - [Cheat Sheet](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/references/quick-reference.md)
+- [Changelog](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/CHANGELOG.md)
 
 ## Reference
 - [Anti-Patterns](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/references/anti-patterns.md)
@@ -27,7 +28,11 @@ Welcome to the VDD community wiki.
 - [Best-Practice Benchmark](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/vdd/docs/best-practice-benchmark.md)
 - [Compliance Evidence](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/references/compliance-evidence.md)
 
+## MCP Server
+- [API Endpoint](https://vdd.simonmak.com/api/sse) — `GET` returns 14 VDD tools, `POST` returns phase results
+- [Source](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/api/sse.js) — Vercel serverless function handler
+
 ## Community
 - [Discussions](https://github.com/simonplmak-cloud/vision-driven-design/discussions)
 - [Contributing](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/CONTRIBUTING.md)
-- [Website](https://simonplmak-cloud.github.io/vision-driven-design/)
+- [Website](https://vdd.simonmak.com)
