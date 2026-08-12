@@ -9,7 +9,7 @@
 
 ## MCP API
 - **Endpoint**: `https://vdd.simonmak.com/api/sse`
-- **GET**: Returns 14 VDD tools with service info
+- **GET**: Returns 15 VDD tools (incl. vdd_e2e end-to-end) with service info
 - **POST**: Returns phase results (validate: 113/113 checks passed)
 - **Source**: [api/sse.js](https://github.com/simonplmak-cloud/vision-driven-design/blob/main/api/sse.js)
 - **Packages**: [vdd-engine](https://github.com/simonplmak-cloud/vision-driven-design/tree/main/packages/vdd-engine) · [vdd-mcp](https://github.com/simonplmak-cloud/vision-driven-design/tree/main/packages/vdd-mcp) · [vdd-cli](https://github.com/simonplmak-cloud/vision-driven-design/tree/main/packages/vdd-cli)
